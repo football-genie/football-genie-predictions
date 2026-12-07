@@ -1,0 +1,223 @@
+{
+  "name": "football-genie-top-picks",
+  "title": "Football Genie Daily Top Picks",
+  "description": "Every Daily Top Pick Football Genie published before kickoff since 8 July 2026, with its result.",
+  "version": "2026.12.07",
+  "homepage": "https://www.football-genie.com/data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Football Genie",
+      "role": "author",
+      "path": "https://www.football-genie.com"
+    }
+  ],
+  "resources": [
+    {
+      "name": "top_picks",
+      "path": "data/top_picks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "pick_id",
+            "type": "string",
+            "description": "Stable id of the pick.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "published_utc",
+            "type": "datetime",
+            "description": "When the pick was first published (UTC, ISO 8601), always before kickoff.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kickoff_utc",
+            "type": "datetime",
+            "description": "Scheduled kickoff (UTC, ISO 8601).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "league",
+            "type": "string",
+            "description": "Competition name."
+          },
+          {
+            "name": "home",
+            "type": "string",
+            "description": "Home team."
+          },
+          {
+            "name": "away",
+            "type": "string",
+            "description": "Away team."
+          },
+          {
+            "name": "market_category",
+            "type": "string",
+            "description": "Market family, e.g. match result, goals, corners."
+          },
+          {
+            "name": "pick",
+            "type": "string",
+            "description": "The selection as published."
+          },
+          {
+            "name": "genie_probability",
+            "type": "number",
+            "description": "Football Genie's probability for the selection, 0-1."
+          },
+          {
+            "name": "pick_type",
+            "type": "string",
+            "description": "safe or value.",
+            "constraints": {
+              "enum": [
+                "safe",
+                "value"
+              ]
+            }
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank within the day's picks (1 = top)."
+          },
+          {
+            "name": "result",
+            "type": "string",
+            "description": "won, lost or void (stake returned).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "won",
+                "lost",
+                "void"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "pick_id"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "top_picks_jsonl",
+      "path": "data/top_picks.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "pick_id",
+            "type": "string",
+            "description": "Stable id of the pick.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "published_utc",
+            "type": "datetime",
+            "description": "When the pick was first published (UTC, ISO 8601), always before kickoff.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kickoff_utc",
+            "type": "datetime",
+            "description": "Scheduled kickoff (UTC, ISO 8601).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "league",
+            "type": "string",
+            "description": "Competition name."
+          },
+          {
+            "name": "home",
+            "type": "string",
+            "description": "Home team."
+          },
+          {
+            "name": "away",
+            "type": "string",
+            "description": "Away team."
+          },
+          {
+            "name": "market_category",
+            "type": "string",
+            "description": "Market family, e.g. match result, goals, corners."
+          },
+          {
+            "name": "pick",
+            "type": "string",
+            "description": "The selection as published."
+          },
+          {
+            "name": "genie_probability",
+            "type": "number",
+            "description": "Football Genie's probability for the selection, 0-1."
+          },
+          {
+            "name": "pick_type",
+            "type": "string",
+            "description": "safe or value.",
+            "constraints": {
+              "enum": [
+                "safe",
+                "value"
+              ]
+            }
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank within the day's picks (1 = top)."
+          },
+          {
+            "name": "result",
+            "type": "string",
+            "description": "won, lost or void (stake returned).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "won",
+                "lost",
+                "void"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "pick_id"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

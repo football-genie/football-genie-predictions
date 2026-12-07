@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Football Genie Daily Top Picks"
+authors:
+  - name: "Football Genie"
+version: "v2026.12.07"
+date-released: "2026-12-07"
+license: CC-BY-4.0
+url: "https://www.football-genie.com/data"
+# doi: added after the first Zenodo release

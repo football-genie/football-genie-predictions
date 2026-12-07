@@ -1,0 +1,266 @@
+pick_id,published_utc,kickoff_utc,league,home,away,market_category,pick,genie_probability,pick_type,rank,result
+569a2ee6-1042-5750-9fab-61adb9483c73,2026-08-24T04:02:37.116Z,2026-08-24T16:30:00.000Z,Serie A,Bologna,Lazio,Double Chance,Home/Draw,0.7746,value,1,lost
+a921ea45-2753-5089-8fe2-0dc02d2eaa5d,2026-08-24T04:02:37.116Z,2026-08-24T17:30:00.000Z,La Liga,Osasuna,Levante,Total Goals Over/Under,Under 2.5,0.52,value,2,won
+f3325654-71df-5cab-9056-97dc5bbb340a,2026-08-24T04:02:37.116Z,2026-08-24T19:00:00.000Z,Premier League,Fulham,Chelsea,Match Winner,Away,0.57,value,3,won
+73748bce-6db8-5082-a9fe-9bc8b09382ba,2026-08-30T04:01:54.643Z,2026-08-30T15:00:00.000Z,La Liga,Real Madrid,Malaga,Total Goals Over/Under,Over 2.5,0.82,safe,1,won
+c4846744-0f07-5a5f-8646-9a5b7f656fc0,2026-08-30T04:01:54.643Z,2026-08-30T15:00:00.000Z,La Liga,Real Madrid,Malaga,Both Teams to Score,No,0.61,value,3,won
+e2a86035-399c-55b2-8d40-e21cf403e4f3,2026-08-30T04:01:54.643Z,2026-08-30T18:45:00.000Z,Serie A,Cagliari,Inter,Total Goals Over/Under,Over 2.5,0.58,value,1,lost
+63115f59-486a-5c88-ad2b-8a9b3c9ae862,2026-08-30T04:01:54.643Z,2026-08-30T18:45:00.000Z,Serie A,Cagliari,Inter,Match Winner,Away,0.7463,safe,2,won
+fa83e6f5-5fd6-5579-b63b-82a1c9645cf8,2026-08-30T04:01:54.643Z,2026-08-30T19:30:00.000Z,La Liga,Celta Vigo,Athletic Club,Double Chance,Away/Draw,0.7,value,2,won
+60557799-b687-5e48-aa58-88cfb5240d34,2026-08-31T04:02:32.711Z,2026-08-31T16:30:00.000Z,Serie A,Lecce,AS Roma,Match Winner,Away,0.6888,value,1,won
+902380fe-09ce-5da8-be03-031d3384490e,2026-08-31T04:02:32.711Z,2026-08-31T17:30:00.000Z,La Liga,Osasuna,Getafe,Draw No Bet,Home,0.773,value,2,won
+0c9fc639-bc84-54c6-ae83-1a790fce03d0,2026-08-31T04:02:32.711Z,2026-08-31T19:00:00.000Z,Premier League,Aston Villa,Arsenal,Match Winner,Away,0.725,safe,2,won
+82e74d97-41a9-5e68-b8d0-c06ed10531e0,2026-08-31T04:02:32.711Z,2026-08-31T19:30:00.000Z,La Liga,Barcelona,Rayo Vallecano,Total Goals Over/Under,Over 2.5,0.8,safe,1,won
+a589adc8-8c94-51fd-adb1-daf9da1f4987,2026-08-31T04:02:32.711Z,2026-08-31T19:30:00.000Z,La Liga,Barcelona,Rayo Vallecano,Both Teams to Score,No,0.58,value,3,lost
+8a4f8fa5-fc11-5347-a72f-2edcd4500449,2026-09-04T04:13:39.203Z,2026-09-04T18:45:00.000Z,Serie A,Genoa,Como,Draw No Bet,Away,0.836,value,3,won
+a09ffbf5-fe8d-5fbe-814a-aeb696f64ffa,2026-09-04T04:13:39.203Z,2026-09-04T19:00:00.000Z,Premier League,Ipswich,Liverpool,Match Winner,Away,0.7382,value,1,won
+d017fc61-bd0a-53de-9d90-0065df780cb6,2026-09-04T04:13:39.203Z,2026-09-04T19:00:00.000Z,La Liga,Real Betis,Real Madrid,Double Chance,Away/Draw,0.9294,safe,1,lost
+17d17315-db2f-5df7-a9d3-afe47eee282f,2026-09-04T04:13:39.203Z,2026-09-04T19:00:00.000Z,La Liga,Real Betis,Real Madrid,Match Winner,Away,0.7705,value,2,lost
+64a9cbe1-ec11-59ab-8a0a-be1a65a386a7,2026-09-05T04:03:12.522Z,2026-09-05T14:00:00.000Z,Premier League,Manchester City,Coventry,Match Winner,Home,0.863,safe,1,won
+8da0eb29-ef18-5414-bcb9-527bf65328c9,2026-09-05T04:03:12.522Z,2026-09-05T14:00:00.000Z,Premier League,Manchester City,Coventry,Both Teams to Score,No,0.62,value,1,won
+e2ca45c1-bd18-59c8-b063-bc9315b3dc00,2026-09-05T04:03:12.522Z,2026-09-05T16:30:00.000Z,Bundesliga,FC Schalke 04,Bayern München,Both Teams to Score,No,0.6,value,2,won
+e7145864-96d4-5560-aaa5-73a25868e1ac,2026-09-05T04:03:12.522Z,2026-09-05T19:00:00.000Z,La Liga,Villarreal,Deportivo La Coruna,Draw No Bet,Home,0.888,safe,2,lost
+9822cc86-1110-50e5-8613-0e20e74e2858,2026-09-05T04:03:12.522Z,2026-09-05T19:00:00.000Z,La Liga,Villarreal,Deportivo La Coruna,Match Winner,Home,0.725,value,3,lost
+524f568f-3b59-5f39-846d-62a56358911b,2026-09-06T04:02:19.695Z,2026-09-06T13:00:00.000Z,Serie A,Frosinone,Venezia,Match Winner,Home,0.458,value,2,won
+b8e2f99e-0a57-5a97-9aa8-63336ec9862c,2026-09-06T04:02:19.695Z,2026-09-06T14:15:00.000Z,La Liga,Valencia,Barcelona,Both Teams to Score,No,0.55,value,1,won
+5f0c0088-9786-5d03-b37d-aa92c979da72,2026-09-06T04:02:19.695Z,2026-09-06T14:15:00.000Z,La Liga,Valencia,Barcelona,Match Winner,Away,0.786,safe,2,won
+aa6c05d8-b38a-58ec-a058-ed2d7d14d84e,2026-09-06T04:02:19.695Z,2026-09-06T15:30:00.000Z,Premier League,Arsenal,Chelsea,Draw No Bet,Home,0.84,safe,1,won
+5c311959-a88f-53d9-bfd8-91fdc59e33f1,2026-09-06T04:02:19.695Z,2026-09-06T15:30:00.000Z,Bundesliga,Eintracht Frankfurt,FC Augsburg,Both Teams to Score,No,0.42,value,3,lost
+78180235-eb77-50ac-a109-e32679123bcb,2026-09-07T09:31:39.513Z,2026-09-07T16:30:00.000Z,Serie A,Cagliari,Lecce,Double Chance,Draw/Away,0.6,value,3,lost
+9e78e460-530e-5a51-881b-fe521680d67d,2026-09-07T09:31:02.380Z,2026-09-07T17:00:00.000Z,La Liga,Getafe,Celta Vigo,Both Teams to Score,No,0.65,value,1,lost
+28e447ec-c2b9-55a8-b9ad-2393e6d9c975,2026-09-07T09:31:02.380Z,2026-09-07T17:00:00.000Z,La Liga,Getafe,Celta Vigo,Total Goals Over/Under,Under 1.75,0.58,value,2,lost
+b2d5c5d4-1781-5d97-928d-49aa32c056b3,2026-09-07T09:31:02.380Z,2026-09-07T19:30:00.000Z,La Liga,Elche,Real Sociedad,Draw No Bet,Away,0.645,safe,1,won
+ab677c4f-8e4f-5725-93ae-e245211123c1,2026-09-11T04:01:10.810Z,2026-09-11T19:00:00.000Z,La Liga,Sevilla,Valencia,Both Teams to Score,No,0.6,value,1,won
+b4e299e7-314f-5846-9bb3-0da189bc0791,2026-09-11T04:01:10.810Z,2026-09-11T19:00:00.000Z,La Liga,Sevilla,Valencia,Total Goals Over/Under,Under 2.5,0.63,value,2,won
+9a677837-b500-5600-b73d-8049c09a95b4,2026-09-11T04:01:10.810Z,2026-09-11T19:00:00.000Z,La Liga,Sevilla,Valencia,Match Winner,Home,0.51,value,3,won
+034ddc0b-f392-54e6-9842-8766c7479ac6,2026-09-13T09:15:20.634Z,2026-09-13T13:00:00.000Z,Premier League,Coventry,Brighton,Double Chance,Draw/Away,0.8651,safe,2,won
+e42e431b-a0d1-5e94-beae-36a4d382e9ac,2026-09-13T09:15:20.634Z,2026-09-13T14:15:00.000Z,La Liga,Levante,Barcelona,Match Winner,Away,0.882,safe,3,won
+4a5182e2-0d86-5e32-8a7c-a79915cb45c2,2026-09-13T09:15:20.634Z,2026-09-13T15:30:00.000Z,Premier League,Manchester United,Manchester City,Match Winner,Away,0.56,value,2,won
+385a1316-2ce2-5f8d-a5c2-1bc4e74c050c,2026-09-13T09:15:20.634Z,2026-09-13T16:00:00.000Z,Serie A,Napoli,Bologna,Double Chance,Away/Draw,0.65,value,3,lost
+2c653551-b2c1-51b2-b679-a969db5d8a34,2026-09-13T09:15:20.634Z,2026-09-13T18:45:00.000Z,Serie A,Sassuolo,Juventus,Draw No Bet,Away,0.85,safe,1,lost
+534cab6e-c47e-5220-ab28-16247bc6c8a8,2026-09-13T09:15:20.634Z,2026-09-13T18:45:00.000Z,Serie A,Sassuolo,Juventus,Match Winner,Away,0.67,value,1,lost
+963a18f3-90e2-5a77-8cdb-d2c0004aebc7,2026-09-14T04:02:54.445Z,2026-09-14T16:30:00.000Z,Serie A,Torino,AS Roma,Match Winner,Away,0.73,value,1,won
+d00915cf-a90f-5639-a4e9-fb4646846a06,2026-09-14T04:02:54.445Z,2026-09-14T16:30:00.000Z,Serie A,Como,Parma,Match Winner,Home,0.82,value,2,won
+1c48df6d-acda-5f84-b233-63e2ff8e4dc9,2026-09-14T04:02:54.445Z,2026-09-14T18:45:00.000Z,Serie A,Inter,Udinese,Match Winner,Home,0.83,safe,1,won
+19b2ff42-9764-536d-9c54-7dfc9ce8eeb0,2026-09-15T04:02:23.146Z,2026-09-15T18:00:00.000Z,La Liga,Alaves,Valencia,Match Winner,Home,0.5856,value,1,lost
+531901ae-47d0-5b3b-91fa-222e59b82ce0,2026-09-15T04:02:23.146Z,2026-09-15T18:00:00.000Z,La Liga,Alaves,Valencia,Total Goals Over/Under,Over 2.5,0.48,value,2,lost
+88c9fb20-7a4c-5496-91b1-534df29d8329,2026-09-15T04:02:23.146Z,2026-09-15T19:30:00.000Z,La Liga,Elche,Real Madrid,Match Winner,Away,0.826,safe,1,won
+7534a106-0bd7-5661-bd8b-b1b2d9109b61,2026-09-16T04:02:01.104Z,2026-09-16T17:00:00.000Z,La Liga,Deportivo La Coruna,Sevilla,Both Teams to Score,Yes,0.58,value,1,lost
+42f189b0-0b1c-5f35-8b09-dc354200659d,2026-09-16T04:02:01.104Z,2026-09-16T17:00:00.000Z,La Liga,Atletico Madrid,Osasuna,Total Goals Over/Under,Over 2.5,0.6,value,3,won
+561c327f-e633-5cd4-b57e-72391f17409a,2026-09-16T04:02:01.104Z,2026-09-16T19:30:00.000Z,La Liga,Levante,Athletic Club,Double Chance,Away/Draw,0.79,safe,1,lost
+4cfd7e3f-0804-533a-99f6-4d8483e60a17,2026-09-16T04:02:01.104Z,2026-09-16T19:30:00.000Z,La Liga,Levante,Athletic Club,Match Winner,Away,0.53,value,2,lost
+dfa354d9-536c-5a1e-9a05-a85b3cecb0b6,2026-09-18T04:01:57.276Z,2026-09-18T18:45:00.000Z,Serie A,Monza,Sassuolo,Match Winner,Away,0.548,value,1,lost
+d3256ccd-80f1-5475-9543-d9eed8b62276,2026-09-18T04:01:57.276Z,2026-09-18T18:45:00.000Z,Serie A,Monza,Sassuolo,Total Goals Over/Under,Over 2.5,0.58,value,2,won
+71de1a77-b272-5a81-bd8e-46ff559231f7,2026-09-18T04:01:57.276Z,2026-09-18T19:00:00.000Z,La Liga,Espanyol,Elche,Draw No Bet,Home,0.756,safe,1,lost
+c763ee13-8a2b-555d-8eec-b3b42ec2dd0d,2026-09-18T04:01:57.276Z,2026-09-18T19:00:00.000Z,La Liga,Espanyol,Elche,Match Winner,Home,0.5568,value,3,lost
+9d175b73-ea0c-5cbf-90b9-eb8094c65278,2026-09-19T04:01:31.094Z,2026-09-19T13:30:00.000Z,Bundesliga,Hamburger SV,1. FC Köln,Match Winner,Away,0.57,value,2,lost
+c180a390-a3dc-5d29-ac04-44210e8d0dfd,2026-09-19T04:01:31.094Z,2026-09-19T13:30:00.000Z,Bundesliga,Borussia Mönchengladbach,FSV Mainz 05,Double Chance,Draw/Away,0.82,safe,2,won
+da73a220-6486-5537-bd71-6e0554153b23,2026-09-19T04:01:31.094Z,2026-09-19T14:00:00.000Z,Premier League,Brighton,Arsenal,Double Chance,Away/Draw,0.9,safe,1,lost
+a2f35d42-6553-5c51-8c9d-ab7f1f02b048,2026-09-19T04:01:31.094Z,2026-09-19T14:15:00.000Z,La Liga,Athletic Club,Alaves,Match Winner,Home,0.6978,value,3,lost
+68431a3a-ec02-5bf3-9c8e-8f2929660532,2026-09-19T04:01:31.094Z,2026-09-19T16:30:00.000Z,Premier League,Nottingham Forest,Coventry,Match Winner,Home,0.695,value,1,lost
+6591ee86-dd53-5f5a-ba8e-bafecfa2c5ee,2026-09-19T04:01:31.094Z,2026-09-19T18:45:00.000Z,Serie A,Venezia,Lazio,Double Chance,Away/Draw,0.83,safe,3,won
+399542ed-343a-5373-ad79-87d98995c929,2026-09-20T04:02:03.074Z,2026-09-20T12:00:00.000Z,La Liga,Getafe,Malaga,Double Chance,Home/Draw,0.857,safe,2,won
+f2bb40d1-881f-529d-91fe-8d49bacdca53,2026-09-20T04:02:03.074Z,2026-09-20T12:00:00.000Z,La Liga,Getafe,Malaga,Match Winner,Home,0.579,value,3,won
+4ac50566-9ef0-55d2-9e29-f3cb067de9a9,2026-09-20T04:02:03.074Z,2026-09-20T13:00:00.000Z,Premier League,Manchester City,Sunderland,Match Winner,Home,0.83,safe,1,won
+976ecfa1-3c5d-54e1-af39-603766dc0555,2026-09-20T04:02:03.074Z,2026-09-20T13:00:00.000Z,Serie A,Parma,Genoa,Total Goals Over/Under,Under 2.5,0.65,value,1,lost
+cf35ecbb-8042-59b1-8fd1-61ab7aa7dbb6,2026-09-20T04:02:03.074Z,2026-09-20T15:30:00.000Z,Bundesliga,FC Schalke 04,SV Elversberg,Total Goals Over/Under,Under 3.5,0.65,value,2,won
+82dbdcd1-9483-5144-8e1e-fd8dc1badb81,2026-09-20T04:02:03.074Z,2026-09-20T17:30:00.000Z,Bundesliga,SC Paderborn 07,1899 Hoffenheim,Draw No Bet,Away,0.77,safe,3,lost
+335e4461-0aed-58b1-a79e-31e324336581,2026-09-25T04:01:18.723Z,2026-09-25T16:00:00.000Z,UEFA Nations League,Armenia,Latvia,Double Chance,Draw/Away,0.628,value,1,lost
+53f6be09-149a-56a9-8ccc-d7ff07a9ab8b,2026-09-25T04:01:18.723Z,2026-09-25T16:00:00.000Z,UEFA Nations League,Georgia,Northern Ireland,Draw No Bet,Home,0.85,safe,1,lost
+aa9fb1ce-b401-5b2b-9f99-b6db0aadce59,2026-09-25T04:01:18.723Z,2026-09-25T18:45:00.000Z,UEFA Nations League,Sweden,Romania,Double Chance,Draw/Away,0.575,value,2,lost
+6565ff81-52d7-571a-ad82-e7fd202cf107,2026-09-25T04:01:18.723Z,2026-09-25T18:45:00.000Z,UEFA Nations League,Italy,Belgium,Asian Handicap,Away +0.5,0.722,value,3,won
+0791b8db-124d-51cd-9e6a-907a9b92b260,2026-09-26T04:01:49.475Z,2026-09-26T16:00:00.000Z,UEFA Nations League,Bulgaria,Luxembourg,Double Chance,Away/Draw,0.707,value,2,won
+036b4652-41d1-5f06-bfbf-a3ed65b7f645,2026-09-26T04:01:49.475Z,2026-09-26T16:00:00.000Z,UEFA Nations League,Iceland,Estonia,Asian Handicap,Away +1.5,0.58,value,3,won
+5c62e7f1-8fcd-5095-939e-3f85f11df0fe,2026-09-26T04:01:49.475Z,2026-09-26T18:45:00.000Z,UEFA Nations League,Slovakia,Moldova,Match Winner,Home,0.8742,safe,1,won
+7c29f076-c0ca-52dd-aa1c-386544bd90b5,2026-09-26T04:01:49.475Z,2026-09-26T18:45:00.000Z,UEFA Nations League,England,Spain,Draw No Bet,Away,0.761,value,1,won
+030ac059-0514-5924-96ea-b3fe198a600b,2026-09-27T04:01:00.066Z,2026-09-27T16:00:00.000Z,UEFA Nations League,Austria,Kosovo,Double Chance,Away/Draw,0.492,value,1,lost
+7ca5ac3f-4bc3-5fe0-8b93-0a663e5f7420,2026-09-27T04:01:00.066Z,2026-09-27T16:00:00.000Z,UEFA Nations League,Serbia,Netherlands,Match Winner,Away,0.7965,safe,1,won
+a08cddff-b5ca-549d-b507-58c2566b67bb,2026-09-27T04:01:00.066Z,2026-09-27T16:00:00.000Z,UEFA Nations League,Denmark,Wales,Both Teams to Score,No,0.6,value,2,won
+f87cecb7-9f78-5df3-ad3c-4c4d74b53a51,2026-09-27T04:01:00.066Z,2026-09-27T16:00:00.000Z,UEFA Nations League,Denmark,Wales,Match Winner,Home,0.7599,safe,2,won
+cbc21de0-93c1-5474-bd1a-d30f34e3d55f,2026-09-27T04:01:00.066Z,2026-09-27T16:00:00.000Z,UEFA Nations League,Denmark,Wales,Total Goals Over/Under,Under 2.5,0.54,value,3,won
+ccdf9342-c232-54d1-8f12-fd041beac99a,2026-09-28T04:02:22.394Z,2026-09-28T16:00:00.000Z,UEFA Nations League,Latvia,Cyprus,Double Chance,Draw/Away,0.692,safe,2,won
+da7a21a8-f4f4-5b8c-873c-2737ebf04e8f,2026-09-28T04:02:22.394Z,2026-09-28T16:00:00.000Z,UEFA Nations League,Latvia,Cyprus,Match Winner,Away,0.373,value,2,lost
+60cd7bb9-27d0-5658-9804-4fc5a6a36d57,2026-09-28T04:02:22.394Z,2026-09-28T18:45:00.000Z,UEFA Nations League,Belgium,France,Match Winner,Home,0.4,value,1,lost
+e982c67c-eef4-56b5-a641-8d132d161f5c,2026-09-28T04:02:22.394Z,2026-09-28T18:45:00.000Z,UEFA Nations League,Northern Ireland,Hungary,Total Goals Over/Under,Under 2.5,0.67,safe,1,won
+0ce6b1a3-9dae-515e-9972-15bd10f70659,2026-09-28T04:02:22.394Z,2026-09-28T18:45:00.000Z,UEFA Nations League,Romania,Bosnia & Herzegovina,Double Chance,Away/Draw,0.65,value,3,won
+e5b49c66-8c73-5b7a-a611-940354a70d9e,2026-09-28T04:02:22.394Z,2026-09-28T18:45:00.000Z,UEFA Nations League,Belgium,France,Double Chance,Home/Draw,0.65,safe,3,lost
+d76ee268-d042-56b5-8267-395aac0616b9,2026-10-01T04:02:08.958Z,2026-10-01T16:00:00.000Z,UEFA Nations League,Azerbaijan,Liechtenstein,Both Teams to Score,No,0.78,safe,1,won
+b0e833eb-128e-5de2-bc1c-0f155c0a60ba,2026-10-01T04:02:08.958Z,2026-10-01T18:45:00.000Z,UEFA Nations League,Wales,Norway,Match Winner,Away,0.73,value,1,lost
+1dc0c695-e415-5b14-a3ef-fd1c506dab66,2026-10-01T04:02:08.958Z,2026-10-01T18:45:00.000Z,UEFA Nations League,Denmark,Portugal,Double Chance,Away/Draw,0.84,safe,2,won
+701bd689-38ba-5c21-8e1a-190dba488363,2026-10-01T04:02:08.958Z,2026-10-01T18:45:00.000Z,UEFA Nations League,Denmark,Portugal,Match Winner,Away,0.6,value,2,won
+0d7dd769-b3ab-58cc-943a-28b5c4e73c3d,2026-10-01T04:02:08.958Z,2026-10-01T18:45:00.000Z,UEFA Nations League,Greece,Netherlands,Double Chance,Home/Draw,0.64,value,3,won
+9bb324a8-5239-5d17-8e31-783e6ee00835,2026-10-02T12:48:46.796Z,2026-10-02T16:00:00.000Z,UEFA Nations League,Latvia,Montenegro,Match Winner,Away,0.6779,value,2,won
+2556be60-70aa-5b29-a8a8-154ccb1836b4,2026-10-02T12:48:46.796Z,2026-10-02T18:45:00.000Z,UEFA Nations League,Faroe Islands,Slovakia,Draw No Bet,Away,0.908,safe,1,void
+5da9f849-700a-5c71-af5a-df89296a152f,2026-10-02T12:48:46.796Z,2026-10-02T18:45:00.000Z,UEFA Nations League,Belgium,Türkiye,Both Teams to Score,No,0.55,value,1,won
+38bca176-66f6-51f4-aca5-b84eb0209bd7,2026-10-02T12:48:46.796Z,2026-10-02T18:45:00.000Z,UEFA Nations League,Belgium,Türkiye,Double Chance,Home/Draw,0.88,safe,2,won
+7bd5b238-1cb2-5322-a36f-d106d0d0c74b,2026-10-02T12:48:46.796Z,2026-10-02T18:45:00.000Z,UEFA Nations League,Faroe Islands,Slovakia,Match Winner,Away,0.729,value,3,lost
+d07d6e23-465e-54b6-bd0a-bea3185bc003,2026-10-02T12:48:46.796Z,2026-10-02T18:45:00.000Z,UEFA Nations League,Poland,Romania,Draw No Bet,Home,0.84,safe,3,won
+6de2aadf-b796-546a-a392-ce5a1bf23ded,2026-10-04T04:01:30.948Z,2026-10-04T18:45:00.000Z,UEFA Nations League,Portugal,Norway,Draw No Bet,Home,0.84,safe,1,won
+89a63701-5ec0-5611-84e0-c135b13cfc2e,2026-10-04T04:01:30.948Z,2026-10-04T18:45:00.000Z,UEFA Nations League,Rep. Of Ireland,Israel,Match Winner,Home,0.53,value,1,lost
+7c8b379f-abb3-56f9-9853-ed694ef504d3,2026-10-04T04:01:30.948Z,2026-10-04T18:45:00.000Z,UEFA Nations League,Portugal,Norway,Match Winner,Home,0.66,value,2,won
+ca233ad1-983d-5b7b-a336-7eb46db939e7,2026-10-04T04:01:30.948Z,2026-10-04T18:45:00.000Z,UEFA Nations League,Rep. Of Ireland,Israel,Draw No Bet,Home,0.75,safe,2,void
+2ca67d72-d04a-5a7c-9adc-2336b559a506,2026-10-05T04:02:16.410Z,2026-10-05T18:45:00.000Z,UEFA Nations League,Bosnia & Herzegovina,Poland,Draw No Bet,Home,0.577,value,1,won
+e9678275-c150-5399-b01c-99321e1cb9ee,2026-10-05T04:02:16.410Z,2026-10-05T18:45:00.000Z,UEFA Nations League,Ukraine,Hungary,Double Chance,Draw/Away,0.76,safe,1,won
+37572387-fc93-5439-8232-f825cb83e70e,2026-10-05T04:02:16.410Z,2026-10-05T18:45:00.000Z,UEFA Nations League,Italy,Türkiye,Match Winner,Home,0.724,safe,2,won
+921b1dd4-053c-58e3-9c2f-2b6948ec8cc8,2026-10-05T04:02:16.410Z,2026-10-05T18:45:00.000Z,UEFA Nations League,Ukraine,Hungary,Total Goals Over/Under,Under 2.5,0.63,value,2,lost
+f92f10bb-03a7-5e58-af5c-cfa5ec50fa2e,2026-10-05T04:02:16.410Z,2026-10-05T18:45:00.000Z,UEFA Nations League,Bosnia & Herzegovina,Poland,Total Goals Over/Under,Under 2.5,0.55,value,3,won
+675c6827-d169-58b9-aa1d-3d0c0386fd5e,2026-10-10T04:03:21.040Z,2026-10-10T16:00:00.000Z,Serie A,Inter,Parma,Both Teams to Score,No,0.569,value,2,won
+83837f14-b73f-5269-ab35-48146703608b,2026-10-10T04:03:21.040Z,2026-10-10T16:00:00.000Z,Serie A,Inter,Parma,Total Goals Over/Under,Over 2.5,0.704,safe,3,won
+24900a43-b966-5eb3-923e-136fcd7664a3,2026-10-10T04:03:21.040Z,2026-10-10T16:30:00.000Z,Bundesliga,RB Leipzig,Eintracht Frankfurt,Total Goals Over/Under,Over 2.5,0.735,safe,1,won
+6ffaed3f-5bc0-579b-99ae-af415874dd53,2026-10-10T04:03:21.040Z,2026-10-10T16:30:00.000Z,La Liga,Barcelona,Getafe,Both Teams to Score,No,0.597,value,1,won
+0f1656e1-a893-5a3c-86e3-ce6b72b19b9c,2026-10-10T04:03:21.040Z,2026-10-10T19:00:00.000Z,La Liga,Real Madrid,Villarreal,Total Goals Over/Under,Over 2.5,0.733,safe,2,lost
+a3059f2f-2cec-516d-a305-e6d7a5d2ead6,2026-10-11T04:02:04.591Z,2026-10-11T13:00:00.000Z,Premier League,Hull City,Everton,Double Chance,Draw/Away,0.732,safe,1,won
+3d1f58e7-1a05-5eb0-811d-e9ea5bac2b02,2026-10-11T04:02:04.591Z,2026-10-11T13:00:00.000Z,Premier League,Hull City,Everton,Total Goals Over/Under,Under 2.5,0.525,value,3,lost
+640fa44c-05ce-5acf-b1c9-1a4bfd1e9111,2026-10-11T04:02:04.591Z,2026-10-11T15:30:00.000Z,Bundesliga,SC Freiburg,FC Schalke 04,Match Winner,Home,0.58,value,1,won
+cb4ca5cc-1437-55ad-8d29-44fd3cfdceef,2026-10-11T04:02:04.591Z,2026-10-11T15:30:00.000Z,Premier League,Liverpool,Manchester City,Double Chance,Draw/Away,0.669,safe,2,won
+82387329-3919-57d0-bb72-925fb955e6d4,2026-10-11T04:02:04.591Z,2026-10-11T18:45:00.000Z,Serie A,Cagliari,Juventus,Total Goals Over/Under,Under 2.5,0.535,value,2,won
+7854ae7b-f7e8-5b4f-bf0d-63c8c84703cd,2026-10-12T04:06:42.119Z,2026-10-12T19:00:00.000Z,Premier League,Coventry,Newcastle,Double Chance,Draw/Away,0.708,safe,1,lost
+194caac5-4481-5642-8105-9b4df4bb09b5,2026-10-13T04:05:06.090Z,2026-10-13T16:45:00.000Z,UEFA Champions League,Sabah FA,Slavia Praha,Double Chance,Draw/Away,0.721,safe,1,lost
+886cc033-5fa6-596c-87ed-81ffcb627dd5,2026-10-13T04:05:06.090Z,2026-10-13T19:00:00.000Z,UEFA Champions League,Viking,Bayern München,Both Teams to Score,Yes,0.548,value,1,won
+58dee60d-0da0-5660-abb5-084723aede69,2026-10-13T04:05:06.090Z,2026-10-13T19:00:00.000Z,UEFA Champions League,Arsenal,Lille,Total Goals Over/Under,Under 3.5,0.601,safe,2,won
+8c692519-47f7-566a-bffb-92118191b995,2026-10-13T04:05:06.090Z,2026-10-13T19:00:00.000Z,UEFA Champions League,Villarreal,Napoli,Both Teams to Score,Yes,0.628,value,2,won
+ac597332-dfb1-50e5-ba46-c3aa403cf2a1,2026-10-13T04:05:06.090Z,2026-10-13T19:00:00.000Z,UEFA Champions League,RB Leipzig,PSV Eindhoven,Match Winner,Home,0.559,value,3,won
+4bd36df9-1324-5ebe-9218-a02ac3d2958d,2026-10-14T04:04:11.912Z,2026-10-14T19:00:00.000Z,UEFA Champions League,Slovan Bratislava,VfB Stuttgart,Match Winner,Away,0.741,safe,1,won
+611c9861-048b-51f1-bbb2-f507c4256bd3,2026-10-14T04:04:11.912Z,2026-10-14T19:00:00.000Z,UEFA Champions League,Aston Villa,Fenerbahçe,Both Teams to Score,Yes,0.577,value,1,lost
+a5b25274-cbb3-5126-9fa6-90d711d9f56e,2026-10-14T04:04:11.912Z,2026-10-14T19:00:00.000Z,UEFA Champions League,Real Betis,FC Porto,Double Chance,Home/Draw,0.731,safe,2,won
+de98cb41-e99f-57d3-8149-25fa07605b2e,2026-10-14T04:04:11.912Z,2026-10-14T19:00:00.000Z,UEFA Champions League,Manchester City,Paris Saint Germain,Double Chance,Home/Draw,0.684,safe,3,lost
+2e5764a9-7c3c-54fa-bcaf-a1b5c6c4bee9,2026-10-16T04:02:03.898Z,2026-10-16T18:45:00.000Z,Serie A,Frosinone,Sassuolo,Both Teams to Score,Yes,0.69,safe,2,won
+563bce78-d11c-5879-8cbf-f49b432e4324,2026-10-16T04:02:03.898Z,2026-10-16T19:00:00.000Z,La Liga,Deportivo La Coruna,Levante,Double Chance,Home/Draw,0.728,safe,1,won
+0c220665-93ab-5aa8-9dd3-fa03606849f3,2026-10-17T04:02:40.138Z,2026-10-17T11:30:00.000Z,Premier League,Everton,Chelsea,Double Chance,Draw/Away,0.707,safe,2,won
+39341566-dd62-5cff-8a58-812e3b05c87e,2026-10-17T04:02:40.138Z,2026-10-17T13:30:00.000Z,Bundesliga,Werder Bremen,SC Paderborn 07,Match Winner,Home,0.538,value,1,lost
+0582d6ab-abdd-5a67-b245-65388adfdfc7,2026-10-17T04:02:40.138Z,2026-10-17T13:30:00.000Z,Bundesliga,Union Berlin,Borussia Dortmund,Match Winner,Away,0.609,value,2,lost
+61a6378c-56a4-5163-9389-daf32146a16e,2026-10-17T04:02:40.138Z,2026-10-17T14:00:00.000Z,Premier League,Manchester City,Ipswich,Total Goals Over/Under,Over 2.5,0.69,safe,1,won
+3750f26a-4af4-50cc-b106-a0226daceda5,2026-10-17T04:02:40.138Z,2026-10-17T18:45:00.000Z,Serie A,AS Roma,Genoa,Total Goals Over/Under,Under 3.5,0.656,safe,3,won
+e5b00394-c862-5534-8bea-98fcc38700c8,2026-10-18T04:03:27.358Z,2026-10-18T13:00:00.000Z,Serie A,Fiorentina,Como,Double Chance,Draw/Away,0.724,safe,1,won
+3fcb7f59-9edc-5dcb-a9b3-a79e12faba94,2026-10-18T04:03:27.358Z,2026-10-18T13:00:00.000Z,Serie A,Fiorentina,Como,Total Goals Over/Under,Over 2.5,0.574,value,2,won
+aaee415d-5cd4-5d90-b34f-ba9d80430dfa,2026-10-18T04:03:27.358Z,2026-10-18T15:30:00.000Z,Premier League,Nottingham Forest,Arsenal,Total Goals Over/Under,Under 2.5,0.51,value,1,won
+c5386a87-574b-5bcd-8910-d6b506cb299a,2026-10-18T04:03:27.358Z,2026-10-18T16:30:00.000Z,La Liga,Malaga,Real Sociedad,Double Chance,Draw/Away,0.71,safe,2,won
+8b8d7332-858c-547b-b754-2edfe2756dcd,2026-10-19T04:02:08.963Z,2026-10-19T18:45:00.000Z,Serie A,Parma,Torino,Double Chance,Draw/Away,0.714,safe,1,won
+03ccfc83-1564-512a-bcd4-1f97e5fe4a13,2026-10-20T04:04:49.999Z,2026-10-20T16:45:00.000Z,UEFA Champions League,Sabah FA,Borussia Dortmund,Match Winner,Away,0.755,safe,1,won
+0d5dd4b7-f255-5254-be2d-85fe86e4d8f4,2026-10-21T04:03:28.932Z,2026-10-21T19:00:00.000Z,UEFA Champions League,Club Brugge KV,Lens,Double Chance,Home/Draw,0.713,safe,1,won
+f7990da8-097f-54f6-b06f-74d87fce32ff,2026-10-21T04:03:28.932Z,2026-10-21T19:00:00.000Z,UEFA Champions League,Real Betis,Feyenoord,Both Teams to Score,Yes,0.663,value,1,lost
+0eaab62f-2421-5279-9702-0827d8c253aa,2026-10-21T04:03:28.932Z,2026-10-21T19:00:00.000Z,UEFA Champions League,Aston Villa,Viking,Both Teams to Score,Yes,0.578,value,2,won
+e8d0d40f-82fe-5984-88e3-0dcc4dd7c413,2026-10-21T04:03:28.932Z,2026-10-21T19:00:00.000Z,UEFA Champions League,Bayern München,Arsenal,Double Chance,Home/Draw,0.721,safe,2,won
+165709fe-5722-5b5f-a81d-67e33fdd874e,2026-10-21T04:03:28.932Z,2026-10-21T19:00:00.000Z,UEFA Champions League,Real Madrid,RB Leipzig,Both Teams to Score,Yes,0.63,value,3,won
+e32624ac-55a7-5897-941e-41624a4891bb,2026-10-21T04:03:28.932Z,2026-10-21T19:00:00.000Z,UEFA Champions League,Real Betis,Feyenoord,Total Goals Over/Under,Over 2.5,0.696,safe,3,lost
+42633450-d3fc-50bf-89fe-f02bc7882d2e,2026-10-24T04:04:07.325Z,2026-10-24T13:30:00.000Z,Bundesliga,FSV Mainz 05,Werder Bremen,Total Goals Over/Under,Over 2.5,0.624,value,1,won
+a0e8948f-58c8-597a-b508-3de50872b280,2026-10-24T04:04:07.325Z,2026-10-24T14:15:00.000Z,La Liga,Racing Santander,Espanyol,Both Teams to Score,Yes,0.622,value,2,won
+70dbdc29-676c-518c-9fe8-a824a8c6324f,2026-10-24T04:04:07.325Z,2026-10-24T16:30:00.000Z,La Liga,Valencia,Villarreal,Double Chance,Draw/Away,0.701,safe,3,won
+1bcea9c9-fffc-5ee6-b29a-1af8ef83ab53,2026-10-24T04:04:07.325Z,2026-10-24T18:45:00.000Z,Serie A,Lazio,Parma,Match Winner,Home,0.684,safe,1,won
+dedffeff-5289-5db8-b1e5-a9f36274d3a2,2026-10-24T04:04:07.325Z,2026-10-24T18:45:00.000Z,Serie A,Lazio,Parma,Both Teams to Score,No,0.556,value,3,lost
+689151a6-7757-5ff2-9505-c0215511ba59,2026-10-24T04:04:07.325Z,2026-10-24T19:00:00.000Z,La Liga,Atletico Madrid,Deportivo La Coruna,Match Winner,Home,0.747,safe,2,won
+67edd123-ce0a-5f11-b4b9-077f36499479,2026-10-25T04:02:25.403Z,2026-10-25T11:30:00.000Z,Serie A,Inter,Fiorentina,Match Winner,Home,0.709,safe,1,won
+128f68bb-40ec-5666-8879-67d9ecb8795a,2026-10-25T04:02:25.403Z,2026-10-25T13:00:00.000Z,La Liga,Athletic Club,Getafe,Match Winner,Home,0.618,value,1,won
+960519b3-9bbe-5c9e-b94f-fea6f2ceea73,2026-10-25T04:02:25.403Z,2026-10-25T14:00:00.000Z,Serie A,Genoa,Venezia,Double Chance,Home/Draw,0.735,safe,2,won
+2e54e8d4-32e5-5b55-aa99-7af38825f941,2026-10-25T04:02:25.403Z,2026-10-25T14:30:00.000Z,Bundesliga,1899 Hoffenheim,Bayer Leverkusen,Both Teams to Score,Yes,0.706,safe,3,lost
+b3426de7-1963-5b3a-a33e-2cf2afd7c218,2026-10-27T04:03:00.211Z,2026-10-27T17:30:00.000Z,Serie A,Sassuolo,Lazio,Double Chance,Draw/Away,0.706,safe,1,won
+7adff609-7801-5717-8fe2-053e4f21f7f9,2026-10-28T04:03:23.621Z,2026-10-28T17:30:00.000Z,Serie A,Venezia,Inter,Match Winner,Away,0.704,safe,1,won
+32164317-de0c-59c0-b145-c3fa675031bc,2026-10-28T04:03:23.621Z,2026-10-28T19:45:00.000Z,Serie A,Genoa,Juventus,Total Goals Over/Under,Under 2.5,0.545,value,1,won
+efb15860-bdb8-589a-9b6a-67849a702b79,2026-10-28T04:03:23.621Z,2026-10-28T19:45:00.000Z,Serie A,Monza,Napoli,Total Goals Over/Under,Over 2.5,0.553,value,2,won
+2d94fcdd-91f1-5c02-bdbc-4a24d6a893b3,2026-10-28T04:03:23.621Z,2026-10-28T19:45:00.000Z,Serie A,Monza,Napoli,Both Teams to Score,Yes,0.553,value,3,won
+f411c6a5-5068-50de-b14f-edd3fe3364dc,2026-10-31T04:03:21.944Z,2026-10-31T14:30:00.000Z,Bundesliga,Bayer Leverkusen,VfB Stuttgart,Double Chance,Home/Draw,0.748,safe,2,lost
+583e4a9f-f2d2-5fcf-9e7b-280ff37c0d7a,2026-10-31T04:03:21.944Z,2026-10-31T15:00:00.000Z,Premier League,Manchester City,Brighton,Total Goals Over/Under,Over 2.5,0.674,value,1,lost
+0833d3dc-a89a-5789-ae1a-63c9782bc859,2026-10-31T04:03:21.944Z,2026-10-31T15:00:00.000Z,Premier League,Bournemouth,Leeds,Double Chance,Home/Draw,0.733,safe,3,won
+84e2e621-7345-5a74-a6b8-67fd2518918c,2026-10-31T04:03:21.944Z,2026-10-31T17:00:00.000Z,Serie A,Udinese,AS Roma,Match Winner,Away,0.619,value,3,won
+4a31e451-acb8-5653-9240-d2e0ffc81460,2026-10-31T04:03:21.944Z,2026-10-31T17:30:00.000Z,La Liga,Real Betis,Malaga,Match Winner,Home,0.707,safe,1,won
+948be4f1-b739-5ed2-908c-3e510fcd3eed,2026-10-31T04:03:21.944Z,2026-10-31T17:30:00.000Z,Bundesliga,Bayern München,Borussia Dortmund,Both Teams to Score,Yes,0.65,value,2,won
+d0bd59a8-5d0f-5332-96e0-ae9726686f15,2026-11-01T04:04:41.114Z,2026-11-01T11:30:00.000Z,Serie A,Como,Venezia,Match Winner,Home,0.728,safe,1,won
+d831d6bd-f0fb-56a7-a156-03acc0719f92,2026-11-01T04:04:41.114Z,2026-11-01T14:00:00.000Z,Serie A,Frosinone,Torino,Both Teams to Score,Yes,0.69,value,1,lost
+d5461a4c-caba-5daa-a787-0c5b9c8e48f3,2026-11-01T04:04:41.114Z,2026-11-01T14:00:00.000Z,Serie A,Lazio,Cagliari,Match Winner,Home,0.662,safe,2,won
+3f9a2eac-7cf8-5854-a280-cc5e39daca65,2026-11-01T04:04:41.114Z,2026-11-01T17:30:00.000Z,La Liga,Elche,Valencia,Total Goals Over/Under,Under 2.5,0.53,value,2,won
+66bd898e-dd01-5aaf-9660-e15e982c4c14,2026-11-02T04:03:25.307Z,2026-11-02T19:45:00.000Z,Serie A,Atalanta,Parma,Match Winner,Home,0.637,safe,1,lost
+b3da4808-1099-568c-9b17-d918301948ae,2026-11-02T04:03:25.307Z,2026-11-02T20:00:00.000Z,La Liga,Deportivo La Coruna,Osasuna,Double Chance,Home/Draw,0.727,safe,2,won
+a5be1244-0aac-5531-945e-b5b127e35631,2026-11-03T04:02:10.182Z,2026-11-03T20:00:00.000Z,UEFA Champions League,Atletico Madrid,Bayern München,Both Teams to Score,Yes,0.68,safe,1,lost
+b238a718-8b45-538e-a38c-078b9c4e62cc,2026-11-03T04:02:10.182Z,2026-11-03T20:00:00.000Z,UEFA Champions League,Villarreal,Paris Saint Germain,Both Teams to Score,Yes,0.67,safe,2,lost
+dd3709e4-2fbe-5b12-962f-caeab0702fd6,2026-11-03T04:02:10.182Z,2026-11-03T20:00:00.000Z,UEFA Champions League,Lask Linz,Slovan Bratislava,Total Goals Over/Under,Over 2.5,0.681,safe,3,won
+8fc88a2c-247d-585b-8e9d-64434bca5bad,2026-11-04T04:04:40.497Z,2026-11-04T20:00:00.000Z,UEFA Champions League,Slavia Praha,Arsenal,Total Goals Over/Under,Under 3.5,0.586,value,1,won
+c5489702-b3d7-56fd-8758-e5f4df87729b,2026-11-04T04:04:40.497Z,2026-11-04T20:00:00.000Z,UEFA Champions League,Slavia Praha,Arsenal,Match Winner,Away,0.759,safe,1,won
+8e0b0316-aec0-5c20-8996-19297fede43c,2026-11-07T04:03:45.099Z,2026-11-07T15:00:00.000Z,Premier League,Arsenal,Hull City,Both Teams to Score,No,0.619,value,1,won
+98a07aac-4325-5d21-a040-f3755603f1fd,2026-11-07T04:03:45.099Z,2026-11-07T15:00:00.000Z,Premier League,Arsenal,Hull City,Total Goals Over/Under,Under 3.5,0.585,safe,3,won
+a7780366-8018-55fe-b4bd-2712fdb591b2,2026-11-07T04:03:45.099Z,2026-11-07T17:00:00.000Z,Serie A,Parma,Bologna,Draw No Bet,Away,0.709,safe,2,won
+cc88c3be-5f6d-50ad-b5d7-65cd73538c19,2026-11-07T04:03:45.099Z,2026-11-07T17:30:00.000Z,La Liga,Osasuna,Athletic Club,Total Goals Over/Under,Under 2.5,0.54,value,2,won
+bee40145-5582-5406-9a27-4b3ce5b23f1f,2026-11-07T04:03:45.099Z,2026-11-07T20:00:00.000Z,La Liga,Valencia,Real Madrid,Match Winner,Away,0.745,safe,1,won
+42f7e945-b54b-5ddb-99b7-4bd1ac9e2345,2026-11-08T04:02:52.853Z,2026-11-08T14:00:00.000Z,Premier League,Sunderland,Chelsea,Double Chance,Draw/Away,0.742,safe,1,lost
+344ef9b5-031b-53b9-9323-496749f3edc9,2026-11-08T04:02:52.853Z,2026-11-08T14:00:00.000Z,Premier League,Brighton,Brentford,Double Chance,Home/Draw,0.737,safe,2,won
+ab9d61cd-f56b-51d7-b0f4-20832f8c9d7f,2026-11-08T04:02:52.853Z,2026-11-08T16:30:00.000Z,Bundesliga,SC Freiburg,Union Berlin,Match Winner,Home,0.631,value,2,won
+621b3e93-a58b-51c4-8d42-f84b4b4a9ffb,2026-11-08T04:02:52.853Z,2026-11-08T17:00:00.000Z,Serie A,Inter,Como,Double Chance,Home/Draw,0.736,safe,3,won
+193ba606-01ba-5554-ac09-42c550e80eff,2026-11-08T04:02:52.853Z,2026-11-08T17:30:00.000Z,La Liga,Celta Vigo,Levante,Total Goals Over/Under,Under 2.5,0.51,value,3,won
+fbb20f66-ef96-56bb-8b64-f928dc4aaf1a,2026-11-08T04:02:52.853Z,2026-11-08T18:30:00.000Z,Bundesliga,1899 Hoffenheim,FC Schalke 04,Match Winner,Home,0.589,value,1,won
+c501dd39-c728-5af6-9e8f-7f76d341e86f,2026-11-12T04:01:40.831Z,2026-11-12T19:45:00.000Z,UEFA Nations League,San Marino,Belarus,Both Teams to Score,No,0.676,safe,1,won
+13fe176a-4e0c-5529-87c3-4b115cd84953,2026-11-12T04:01:40.831Z,2026-11-12T19:45:00.000Z,UEFA Nations League,Montenegro,Latvia,Match Winner,Home,0.73,safe,2,won
+16d6b5e7-5d7f-5b3f-95ac-86ff54770e8b,2026-11-13T04:03:52.587Z,2026-11-13T19:45:00.000Z,UEFA Nations League,Liechtenstein,Azerbaijan,Total Goals Over/Under,Under 2.5,0.548,value,1,won
+97fd862e-e4b6-541c-9538-6d010789ce67,2026-11-13T04:03:52.587Z,2026-11-13T19:45:00.000Z,UEFA Nations League,Liechtenstein,Azerbaijan,Both Teams to Score,No,0.711,safe,1,won
+111db8f8-9682-557d-af8c-0f5b48127c46,2026-11-13T04:03:52.587Z,2026-11-13T19:45:00.000Z,UEFA Nations League,Scotland,FYR Macedonia,Both Teams to Score,No,0.659,safe,2,lost
+3a57c721-f360-5c8c-81f7-1cb79582ffef,2026-11-13T04:03:52.587Z,2026-11-13T19:45:00.000Z,UEFA Nations League,Luxembourg,Estonia,Total Goals Over/Under,Under 2.5,0.61,value,2,won
+38467905-7e8f-5925-985c-9c2c1769ad96,2026-11-13T04:03:52.587Z,2026-11-13T19:45:00.000Z,UEFA Nations League,Andorra,Gibraltar,Both Teams to Score,No,0.661,safe,3,won
+a9d27df8-899d-52bd-a8eb-76961c62bf9d,2026-11-13T04:03:52.587Z,2026-11-13T19:45:00.000Z,UEFA Nations League,Luxembourg,Estonia,Both Teams to Score,No,0.56,value,3,won
+938d57a4-51f9-5d1b-96ee-14c4011167e0,2026-11-14T04:02:44.979Z,2026-11-14T14:00:00.000Z,UEFA Nations League,Kosovo,Israel,Total Goals Over/Under,Under 2.5,0.509,value,2,won
+4ff32b6b-6968-5f75-8acf-02fef9251f1f,2026-11-14T04:02:44.979Z,2026-11-14T19:45:00.000Z,UEFA Nations League,Northern Ireland,Ukraine,Both Teams to Score,No,0.562,value,1,won
+b1110a5d-64eb-52bf-883c-08aebbbace9b,2026-11-14T04:02:44.979Z,2026-11-14T19:45:00.000Z,UEFA Nations League,Northern Ireland,Ukraine,Total Goals Over/Under,Under 2.5,0.626,safe,1,won
+bda5f0e3-3700-56f2-bc51-340c16f49b8a,2026-11-14T04:02:44.979Z,2026-11-14T19:45:00.000Z,UEFA Nations League,Austria,Rep. Of Ireland,Total Goals Over/Under,Over 2.5,0.52,value,3,lost
+4d1e5957-399c-5e50-ab57-03487f8f7417,2026-11-15T10:47:02.318Z,2026-11-15T17:00:00.000Z,UEFA Nations League,Belarus,Albania,Total Goals Over/Under,Under 2.5,0.574,safe,1,won
+84630f36-cd6a-53e7-ac1d-d86f9e9059bb,2026-11-15T10:47:02.318Z,2026-11-15T19:45:00.000Z,UEFA Nations League,Croatia,Czech Republic,Total Goals Over/Under,Over 2.5,0.565,value,1,won
+69fc8331-070e-508b-8715-6b2b5bbbb944,2026-11-16T04:04:57.011Z,2026-11-16T17:00:00.000Z,UEFA Nations League,Estonia,Bulgaria,Both Teams to Score,No,0.585,value,1,lost
+9c9d943f-af56-594c-a13b-6bd8d79d1a69,2026-11-16T04:04:57.011Z,2026-11-16T17:00:00.000Z,UEFA Nations League,Lithuania,Liechtenstein,Both Teams to Score,No,0.767,safe,1,lost
+d9c19922-ad90-56ed-b9a7-c4388f8f2fc2,2026-11-16T04:04:57.011Z,2026-11-16T17:00:00.000Z,UEFA Nations League,Iceland,Luxembourg,Both Teams to Score,No,0.574,safe,2,won
+fa95f02b-49bd-52d3-87b7-970495305e62,2026-11-16T04:04:57.011Z,2026-11-16T17:00:00.000Z,UEFA Nations League,Estonia,Bulgaria,Total Goals Over/Under,Under 2.5,0.636,safe,3,lost
+8eb58933-633c-547a-a68e-addd4f498ecc,2026-11-16T04:04:57.011Z,2026-11-16T19:45:00.000Z,UEFA Nations League,FYR Macedonia,Slovenia,Match Winner,Away,0.588,value,2,won
+384f3374-6fa9-5f01-87f0-447ef59e6b56,2026-11-16T04:04:57.011Z,2026-11-16T19:45:00.000Z,UEFA Nations League,Gibraltar,Malta,Total Goals Over/Under,Under 2.5,0.605,value,3,won
+141dd8e2-5c91-5cb8-8253-864fdf29ea65,2026-11-17T04:03:24.557Z,2026-11-17T19:45:00.000Z,UEFA Nations League,Ukraine,Georgia,Total Goals Over/Under,Under 2.5,0.54,value,1,won
+2d9877ca-0977-5ce8-8ba4-c9d9a13f0de4,2026-11-17T04:03:24.557Z,2026-11-17T19:45:00.000Z,UEFA Nations League,Ukraine,Georgia,Double Chance,Home/Draw,0.71,safe,1,won
+d8b013e7-f0c8-5f08-9f5e-fdceafac3af8,2026-11-17T04:03:24.557Z,2026-11-17T19:45:00.000Z,UEFA Nations League,Wales,Portugal,Total Goals Over/Under,Under 3.5,0.598,value,2,lost
+ee77433e-6e5a-596d-86b2-cc92fdcbe77d,2026-11-17T04:03:24.557Z,2026-11-17T19:45:00.000Z,UEFA Nations League,Hungary,Northern Ireland,Total Goals Over/Under,Under 2.5,0.62,safe,2,won
+3cfcf729-f930-597b-b2db-633f2eabf8de,2026-11-17T04:03:24.557Z,2026-11-17T19:45:00.000Z,UEFA Nations League,Rep. Of Ireland,Kosovo,Total Goals Over/Under,Under 2.5,0.612,safe,3,lost
+b3383dcd-0eec-5a4b-aab4-a4b411c9d3e6,2026-11-17T04:03:24.557Z,2026-11-17T19:45:00.000Z,UEFA Nations League,Hungary,Northern Ireland,Both Teams to Score,No,0.573,value,3,lost
+00fede7c-78b3-5684-8c02-005311b291a1,2026-11-21T04:03:32.508Z,2026-11-21T14:00:00.000Z,Serie A,Como,Cagliari,Match Winner,Home,0.728,safe,1,won
+3a1c4928-e511-5b1f-8832-07b28832713a,2026-11-21T04:03:32.508Z,2026-11-21T14:00:00.000Z,Serie A,Como,Cagliari,Total Goals Over/Under,Under 3.5,0.593,value,3,won
+b41488fc-00b1-5b50-b05e-6ded028bc068,2026-11-21T04:03:32.508Z,2026-11-21T15:15:00.000Z,La Liga,Rayo Vallecano,Valencia,Total Goals Over/Under,Under 2.5,0.53,value,2,won
+f16b2219-92b6-5137-94fd-6384a10feb11,2026-11-21T04:03:32.508Z,2026-11-21T20:00:00.000Z,La Liga,Real Madrid,Celta Vigo,Both Teams to Score,No,0.535,value,1,lost
+97303acc-6c8f-5520-8bc1-5462d11fb82b,2026-11-22T04:03:31.559Z,2026-11-22T11:30:00.000Z,Serie A,Juventus,Venezia,Match Winner,Home,0.709,safe,1,won
+25b1423b-7886-5966-ad3a-7356232743d3,2026-11-22T04:03:31.559Z,2026-11-22T11:30:00.000Z,Serie A,Juventus,Venezia,Both Teams to Score,No,0.521,value,2,won
+c19dc41d-190d-593b-92b8-1bc57fcf1d2b,2026-11-22T04:03:31.559Z,2026-11-22T14:00:00.000Z,Premier League,Hull City,Brighton,Match Winner,Away,0.651,value,3,lost
+80c60483-ae60-5395-a0c3-96e66459f395,2026-11-22T04:03:31.559Z,2026-11-22T17:30:00.000Z,La Liga,Osasuna,Malaga,Total Goals Over/Under,Under 2.5,0.535,value,1,won
+48ae32c1-a86e-5904-8389-7012c5c49435,2026-11-22T04:03:31.559Z,2026-11-22T19:45:00.000Z,Serie A,Atalanta,Inter,Total Goals Over/Under,Over 2.5,0.682,safe,2,won
+ee719ddf-9baa-5e71-a13d-ef8ad613f9c4,2026-11-23T04:02:05.296Z,2026-11-23T19:45:00.000Z,Serie A,Monza,Fiorentina,Both Teams to Score,Yes,0.622,value,1,lost
+1b4baf2b-561e-545d-8bce-5b5b4ded4e7c,2026-11-23T04:02:05.296Z,2026-11-23T19:45:00.000Z,Serie A,Monza,Fiorentina,Total Goals Over/Under,Over 2.5,0.597,value,2,won
+84afc982-9900-5da2-bf43-08bc6795479d,2026-11-23T04:02:05.296Z,2026-11-23T20:00:00.000Z,Premier League,Brentford,Everton,Double Chance,Home/Draw,0.68,safe,1,won
+bf7fcc36-198c-5b31-954a-1f111be9966e,2026-11-24T04:45:49.838Z,2026-11-24T20:00:00.000Z,UEFA Champions League,Como,AEK Athens FC,Match Winner,Home,0.741,safe,1,won
+c24d67bf-995f-52e5-904c-9344aa57457d,2026-11-24T08:39:59.512Z,2026-11-24T20:00:00.000Z,UEFA Champions League,RB Leipzig,Lens,Match Winner,Home,0.688,safe,2,won
+3b213dfd-3a56-5d6f-91dd-047602d21331,2026-11-24T08:39:59.512Z,2026-11-24T20:00:00.000Z,UEFA Champions League,Feyenoord,FC Porto,Both Teams to Score,Yes,0.62,safe,3,lost
+664626ce-f875-559c-b2b9-1911a5b5ec13,2026-11-25T04:01:49.642Z,2026-11-25T20:00:00.000Z,UEFA Champions League,Sporting CP,Manchester United,Both Teams to Score,Yes,0.656,value,1,won
+ddb59512-84dd-518b-a3ba-a9e2bbcdfbb0,2026-11-25T04:01:49.642Z,2026-11-25T20:00:00.000Z,UEFA Champions League,Inter,VfB Stuttgart,Match Winner,Home,0.67,safe,1,won
+a4ca2dd4-c9fe-5f01-8047-8f67b5749645,2026-11-25T04:01:49.642Z,2026-11-25T20:00:00.000Z,UEFA Champions League,Paris Saint Germain,AS Roma,Total Goals Over/Under,Over 2.5,0.715,safe,2,won
+ceffc160-38f7-5554-b38f-6274c8efe7ea,2026-11-25T04:01:49.642Z,2026-11-25T20:00:00.000Z,UEFA Champions League,Shakhtar Donetsk,Fenerbahçe,Double Chance,Draw/Away,0.643,value,2,won
+490416b5-4d8c-5c07-881a-3d3cc89b1256,2026-11-25T04:01:49.642Z,2026-11-25T20:00:00.000Z,UEFA Champions League,Lille,Bayern München,Both Teams to Score,Yes,0.577,value,3,won
+c81edf9a-cb45-52ee-b574-4cd95f60b744,2026-11-27T04:03:38.807Z,2026-11-27T19:30:00.000Z,Bundesliga,Werder Bremen,Borussia Mönchengladbach,Match Winner,Home,0.554,value,1,lost
+ee1d3b35-326c-5d8b-b751-3dd5a861f25c,2026-11-27T04:03:38.807Z,2026-11-27T19:45:00.000Z,Serie A,Venezia,Bologna,Double Chance,Draw/Away,0.722,safe,1,won
+81281363-c16d-51b1-88fd-3d2009d45420,2026-11-28T04:04:14.368Z,2026-11-28T14:30:00.000Z,Bundesliga,Hamburger SV,Bayern München,Total Goals Over/Under,Over 2.5,0.728,safe,1,lost
+cc130424-9090-509f-ad35-2af5bdaaca56,2026-11-28T04:04:14.368Z,2026-11-28T15:15:00.000Z,La Liga,Malaga,Athletic Club,Match Winner,Away,0.57,value,3,won
+dae9b6cf-3dde-5367-803a-e18487f8c222,2026-11-28T04:04:14.368Z,2026-11-28T17:30:00.000Z,La Liga,Elche,Atletico Madrid,Total Goals Over/Under,Under 3.5,0.599,value,1,lost
+df65a13a-e838-570a-8a24-223359813506,2026-11-28T04:04:14.368Z,2026-11-28T17:30:00.000Z,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,Both Teams to Score,Yes,0.72,safe,2,won
+fd7aa85c-5cd4-534e-8d75-6333c2b3a694,2026-11-28T04:04:14.368Z,2026-11-28T17:30:00.000Z,Premier League,Ipswich,Aston Villa,Total Goals Over/Under,Under 3.5,0.597,value,2,lost
+1a26aca7-8c08-54ca-a0a3-4a3057da4196,2026-11-28T04:04:14.368Z,2026-11-28T20:00:00.000Z,La Liga,Real Madrid,Alaves,Total Goals Over/Under,Over 2.5,0.731,safe,3,won
+8e4d2500-e78f-52a5-a2ae-03e272924190,2026-11-29T04:04:26.524Z,2026-11-29T13:00:00.000Z,La Liga,Valencia,Osasuna,Double Chance,Home/Draw,0.727,safe,1,won
+bfc2feb3-c7f8-5069-be44-6f4a47f34745,2026-11-29T04:04:26.524Z,2026-11-29T14:30:00.000Z,Bundesliga,SC Freiburg,RB Leipzig,Both Teams to Score,Yes,0.677,value,1,won
+5ddf1d4e-cbd6-5548-b822-51accdbef020,2026-11-29T04:04:26.524Z,2026-11-29T17:00:00.000Z,Serie A,AS Roma,Monza,Total Goals Over/Under,Over 2.5,0.724,safe,2,won
+6847beff-2f16-51d2-95a2-7004bc152718,2026-11-29T04:04:26.524Z,2026-11-29T18:30:00.000Z,Bundesliga,Borussia Dortmund,Bayer Leverkusen,Total Goals Over/Under,Under 3.5,0.569,value,2,won
+c519da42-fb99-5611-8e16-26b9788ae5be,2026-11-29T04:04:26.524Z,2026-11-29T19:45:00.000Z,Serie A,Como,Juventus,Double Chance,Home/Draw,0.743,safe,3,won
+d5b212e9-7a26-587a-8de1-041486fffa90,2026-12-02T04:04:44.351Z,2026-12-02T18:00:00.000Z,La Liga,Real Sociedad,Real Madrid,Total Goals Over/Under,Over 2.5,0.725,safe,1,won
+a9749eee-892a-5c6e-a9c0-02fd2964d599,2026-12-02T04:04:44.351Z,2026-12-02T19:30:00.000Z,Premier League,Hull City,Nottingham Forest,Total Goals Over/Under,Under 2.5,0.504,value,1,won
+a189c69a-c66c-5d6f-be2c-ac385fc0c17b,2026-12-02T04:04:44.351Z,2026-12-02T19:30:00.000Z,Premier League,Liverpool,Sunderland,Match Winner,Home,0.722,safe,2,won
+e90a3b07-2ece-5ced-ad2f-bf7dfde49d98,2026-12-02T04:04:44.351Z,2026-12-02T19:30:00.000Z,Premier League,Liverpool,Sunderland,Total Goals Over/Under,Under 3.5,0.599,value,2,won
+82cabf8d-5be9-5da6-81ea-2065b2a78805,2026-12-02T04:04:44.351Z,2026-12-02T20:15:00.000Z,Premier League,Bournemouth,Brighton,Double Chance,Home/Draw,0.706,value,3,won
+8ac31206-7e81-5680-bdd5-57b4a0cc1da7,2026-12-02T04:04:44.351Z,2026-12-02T20:15:00.000Z,Premier League,Aston Villa,Everton,Double Chance,Home/Draw,0.741,safe,3,won
+53e24c85-b9f0-5de4-b053-91dcfa476908,2026-12-04T04:02:35.220Z,2026-12-04T19:45:00.000Z,Serie A,Bologna,AS Roma,Draw No Bet,Away,0.732,safe,1,lost
+8923415d-4c25-5440-a54f-1c02a25aa3cf,2026-12-05T04:03:21.351Z,2026-12-05T14:30:00.000Z,Bundesliga,SC Freiburg,1899 Hoffenheim,Double Chance,Home/Draw,0.748,safe,1,won
+2a6ef811-9404-5403-9a03-e9659addc94e,2026-12-05T04:03:21.351Z,2026-12-05T14:30:00.000Z,Bundesliga,RB Leipzig,FSV Mainz 05,Match Winner,Home,0.624,value,2,lost
+53dcafe5-1479-504f-a3d6-0dd629e29ed8,2026-12-05T04:03:21.351Z,2026-12-05T14:30:00.000Z,Bundesliga,Bayer Leverkusen,Borussia Mönchengladbach,Match Winner,Home,0.735,safe,2,won
+c6404de3-611a-5e9c-b844-8048d20724c6,2026-12-05T04:03:21.351Z,2026-12-05T15:00:00.000Z,Premier League,Leeds,Ipswich,Match Winner,Home,0.648,value,1,won
+1c509301-0448-5ab9-bd49-a123b64a58d2,2026-12-05T04:03:21.351Z,2026-12-05T19:45:00.000Z,Serie A,Napoli,Lecce,Total Goals Over/Under,Under 3.5,0.603,value,3,won
+9aa04c8d-7bc8-5c9d-8f39-9de1105f8679,2026-12-05T04:03:21.351Z,2026-12-05T19:45:00.000Z,Serie A,Napoli,Lecce,Match Winner,Home,0.728,safe,3,lost
+e91d8ab1-67b6-529d-bf20-910c54623de1,2026-12-06T04:02:17.768Z,2026-12-06T13:00:00.000Z,La Liga,Osasuna,Elche,Double Chance,Home/Draw,0.751,safe,1,won
+d49fea13-14f0-5f7d-8305-689bdd73ebef,2026-12-06T04:02:17.768Z,2026-12-06T14:00:00.000Z,Premier League,Everton,Fulham,Both Teams to Score,Yes,0.546,value,3,won
+c838c956-0972-5668-a7de-3f3f4c8b5762,2026-12-06T04:02:17.768Z,2026-12-06T16:30:00.000Z,Bundesliga,SV Elversberg,VfB Stuttgart,Double Chance,Draw/Away,0.742,safe,2,lost
+57d3bdc9-271d-50a1-8855-e5d2fbbc4495,2026-12-06T04:02:17.768Z,2026-12-06T17:00:00.000Z,Serie A,Juventus,Udinese,Match Winner,Home,0.665,safe,3,won
+e4ee140d-a9fa-564e-a8b7-99b0acaaa9fa,2026-12-06T04:02:17.768Z,2026-12-06T17:30:00.000Z,La Liga,Getafe,Valencia,Both Teams to Score,No,0.574,value,2,won
+ac6e807d-9025-5a0c-892f-94bb83b34aec,2026-12-06T04:02:17.768Z,2026-12-06T19:45:00.000Z,Serie A,AC Milan,Parma,Both Teams to Score,No,0.578,value,1,won
