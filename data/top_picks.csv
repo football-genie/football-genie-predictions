@@ -264,3 +264,27 @@ c838c956-0972-5668-a7de-3f3f4c8b5762,2026-12-06T04:02:17.768Z,2026-12-06T16:30:0
 57d3bdc9-271d-50a1-8855-e5d2fbbc4495,2026-12-06T04:02:17.768Z,2026-12-06T17:00:00.000Z,Serie A,Juventus,Udinese,Match Winner,Home,0.665,safe,3,won
 e4ee140d-a9fa-564e-a8b7-99b0acaaa9fa,2026-12-06T04:02:17.768Z,2026-12-06T17:30:00.000Z,La Liga,Getafe,Valencia,Both Teams to Score,No,0.574,value,2,won
 ac6e807d-9025-5a0c-892f-94bb83b34aec,2026-12-06T04:02:17.768Z,2026-12-06T19:45:00.000Z,Serie A,AC Milan,Parma,Both Teams to Score,No,0.578,value,1,won
+c71317c6-01d5-5a53-9c5e-ca1c1fae3948,2026-12-07T04:03:16.935Z,2026-12-07T20:00:00.000Z,La Liga,Sevilla,Malaga,Match Winner,Home,0.658,safe,1,won
+8a7a2496-33cc-5192-acee-9702942bef71,2026-12-08T04:13:47.847Z,2026-12-08T20:00:00.000Z,UEFA Champions League,Barcelona,Manchester City,Both Teams to Score,Yes,0.74,safe,1,won
+eda58dbe-6625-5b5f-8dd7-8dff214cea5f,2026-12-08T04:13:47.847Z,2026-12-08T20:00:00.000Z,UEFA Champions League,Barcelona,Manchester City,Match Winner,Home,0.487,value,1,won
+ca7599a8-c793-5a31-94a9-98cec8890a1e,2026-12-08T04:13:47.847Z,2026-12-08T20:00:00.000Z,UEFA Champions League,Manchester United,RB Leipzig,Both Teams to Score,Yes,0.71,safe,2,won
+39cafa5c-099a-5e57-894b-5ed0274670dc,2026-12-09T04:08:12.674Z,2026-12-09T17:45:00.000Z,UEFA Champions League,Slovan Bratislava,Shakhtar Donetsk,Match Winner,Away,0.585,value,1,won
+dbfec6ac-290a-5fa8-9b7f-10d994774136,2026-12-09T04:08:12.674Z,2026-12-09T17:45:00.000Z,UEFA Champions League,Slovan Bratislava,Shakhtar Donetsk,Away Goals Over/Under,Under 2.5,0.667,safe,1,lost
+91177d43-05c1-57cc-bfcf-4b9f340a6b96,2026-12-09T04:08:12.674Z,2026-12-09T17:45:00.000Z,UEFA Champions League,Slovan Bratislava,Shakhtar Donetsk,Total Goals Over/Under,Under 3.5,0.616,safe,2,won
+6c312b09-0cd9-5395-9df4-32e273a0272e,2026-12-09T04:08:12.674Z,2026-12-09T20:00:00.000Z,UEFA Champions League,Arsenal,Real Madrid,Both Teams to Score,Yes,0.619,value,2,won
+5455025b-bc54-5381-bcd0-08943caabc03,2026-12-09T04:08:12.674Z,2026-12-09T20:00:00.000Z,UEFA Champions League,Lask Linz,Fenerbahçe,Both Teams to Score,Yes,0.66,value,3,won
+6bff94bd-c7f6-5bf1-8089-7fb4e145335d,2026-12-09T04:08:12.674Z,2026-12-09T20:00:00.000Z,UEFA Champions League,Liverpool,FC Porto,Match Winner,Home,0.638,safe,3,lost
+7d045cde-a1c4-58d9-9605-1d8326004bb6,2026-12-11T04:09:37.884Z,2026-12-11T19:30:00.000Z,Bundesliga,Hamburger SV,FC Schalke 04,Double Chance,Home/Draw,0.684,safe,1,lost
+7e5ae6d2-bad1-5285-97da-4b74ecde54f0,2026-12-11T04:09:37.884Z,2026-12-11T19:45:00.000Z,Serie A,Udinese,Frosinone,Double Chance,Draw/Away,0.697,safe,2,won
+282672b2-8dcb-5715-9637-80e0dc0fa200,2026-12-11T04:09:37.884Z,2026-12-11T20:00:00.000Z,La Liga,Elche,Sevilla,Draw No Bet,Away,0.665,safe,3,void
+c8711b10-5bf6-57c9-a9a7-39121d14fa2c,2026-12-12T04:03:35.966Z,2026-12-12T14:30:00.000Z,Bundesliga,1. FC Köln,RB Leipzig,Double Chance,Draw/Away,0.742,safe,1,lost
+44ef4a33-c028-5b44-b536-78c4aaf7da86,2026-12-12T04:03:35.966Z,2026-12-12T14:30:00.000Z,Bundesliga,Borussia Dortmund,FC Augsburg,Total Goals Over/Under,Over 2.5,0.686,value,2,won
+01c3ad88-dad8-533e-88c3-235016c0efd7,2026-12-12T04:03:35.966Z,2026-12-12T15:00:00.000Z,Premier League,Fulham,Brentford,Both Teams to Score,Yes,0.593,value,3,lost
+12fa2524-0ec5-5b59-a589-a5744a4dca13,2026-12-12T04:03:35.966Z,2026-12-12T17:30:00.000Z,Premier League,Manchester City,Chelsea,Total Goals Over/Under,Over 2.5,0.666,value,1,won
+1da80a6d-b0b9-5e3f-bed1-bb2d0df4831a,2026-12-12T04:03:35.966Z,2026-12-12T17:30:00.000Z,Bundesliga,Borussia Mönchengladbach,Eintracht Frankfurt,Double Chance,Draw/Away,0.668,safe,2,won
+d71a5d40-3ef5-5e9f-b0ea-65ddb466dcf3,2026-12-12T04:03:35.966Z,2026-12-12T20:00:00.000Z,La Liga,Real Betis,Racing Santander,Match Winner,Home,0.676,safe,3,lost
+3e894323-caf5-5890-9b2c-21c456fafcce,2026-12-13T04:03:55.784Z,2026-12-13T14:00:00.000Z,Premier League,Arsenal,Bournemouth,Total Goals Over/Under,Over 2.5,0.534,value,2,won
+c20ad4f0-8ddb-5971-9205-e2cf92e5fac8,2026-12-13T04:03:55.784Z,2026-12-13T16:30:00.000Z,Bundesliga,1899 Hoffenheim,Bayern München,Both Teams to Score,Yes,0.7,safe,2,won
+891f2aa4-d16f-5de3-90c1-a25e3e7ab8ba,2026-12-13T04:03:55.784Z,2026-12-13T17:30:00.000Z,La Liga,Real Sociedad,Getafe,Match Winner,Home,0.611,value,1,won
+e80fe686-78a6-5c37-8c25-1c31a48c5933,2026-12-13T04:03:55.784Z,2026-12-13T18:30:00.000Z,Bundesliga,Werder Bremen,Bayer Leverkusen,Both Teams to Score,Yes,0.687,safe,1,lost
+1b0708c2-f4c7-5b2d-ab94-39d0f18a49cc,2026-12-13T04:03:55.784Z,2026-12-13T19:45:00.000Z,Serie A,Napoli,AC Milan,Both Teams to Score,Yes,0.573,value,3,won
