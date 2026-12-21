@@ -1,7 +1,7 @@
 # Football Genie Daily Top Picks
 
 Every Daily Top Pick that [Football Genie](https://www.football-genie.com) published before kickoff, from 2026-07-08
-on, with its result. Release v2026.12.14: 289 picks, kickoffs 2026-08-24 to 2026-12-13.
+on, with its result. Release v2026.12.21: 310 picks, kickoffs 2026-08-24 to 2026-12-20.
 
 ## What is in it
 
@@ -47,7 +47,7 @@ type and rank, and the result. **No odds, stakes or third-party statistics** are
 
 ## How to cite
 
-Football Genie (2026). *Football Genie Daily Top Picks* (version v2026.12.14) [Data set]. https://www.football-genie.com/data
+Football Genie (2026). *Football Genie Daily Top Picks* (version v2026.12.21) [Data set]. https://www.football-genie.com/data
 DOI: https://doi.org/10.5281/zenodo.24946130
 
 ## Licence
@@ -57,5 +57,6 @@ to https://www.football-genie.com/data.
 
 ## Changelog
 
+- **v2026.12.21** (2026-12-21): 310 rows, 21 added, 0 corrections.
 - **v2026.12.14** (2026-12-14): 289 rows, 24 added, 0 corrections.
 - **v2026.12.07** (2026-12-07): 265 rows, 265 added, 0 corrections.
