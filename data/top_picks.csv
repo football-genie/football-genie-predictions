@@ -309,3 +309,11 @@ a8c35696-0258-5288-bc8d-86b260d5cd90,2026-12-20T04:04:46.354Z,2026-12-20T14:00:0
 953bc6e0-444b-59bc-bcc9-e4c23633a54c,2026-12-20T04:04:46.354Z,2026-12-20T14:30:00.000Z,Bundesliga,SC Freiburg,VfB Stuttgart,Double Chance,Home/Draw,0.732,safe,3,won
 df6a8997-c075-5bd6-9433-0866ff2af265,2026-12-20T04:04:46.354Z,2026-12-20T16:30:00.000Z,Premier League,Arsenal,Manchester United,Match Winner,Home,0.686,safe,2,won
 c3dfd028-8201-50f3-aa8b-b9b970b3cef7,2026-12-20T04:04:46.354Z,2026-12-20T17:30:00.000Z,La Liga,Alaves,Elche,Match Winner,Home,0.534,value,3,won
+34898117-8f11-5792-aff5-4637da33b823,2026-12-26T09:33:18.689Z,2026-12-26T12:30:00.000Z,Premier League,Aston Villa,Leeds,Double Chance,Home/Draw,0.708,safe,1,won
+1876698f-01d6-53bf-b111-71f9d88ec21d,2026-12-26T09:33:18.689Z,2026-12-26T15:00:00.000Z,Premier League,Everton,Sunderland,Total Goals Over/Under,Under 2.5,0.55,value,1,won
+dc51cefc-5877-5218-b3af-12ede45db4c7,2026-12-26T09:33:18.689Z,2026-12-26T15:00:00.000Z,Premier League,Fulham,Brighton,Match Winner,Away,0.5,value,2,won
+fa162251-3ef0-59ae-b899-d107f8977f0d,2026-12-26T09:33:18.689Z,2026-12-26T15:00:00.000Z,Premier League,Everton,Sunderland,Draw No Bet,Home,0.698,safe,2,lost
+0f259de6-470d-5dad-aadd-fd097da4b15d,2026-12-26T09:33:18.689Z,2026-12-26T17:30:00.000Z,Premier League,Hull City,Liverpool,Total Goals Over/Under,Under 3.5,0.601,safe,3,won
+1e963028-47a4-5342-b861-0db727ce4ba1,2026-12-26T09:33:18.689Z,2026-12-26T20:00:00.000Z,Premier League,Newcastle,Manchester City,Total Goals Over/Under,Under 3.5,0.593,value,3,won
+ca2ec9c8-e95d-5dad-8976-7213900f8338,2026-12-27T04:02:36.491Z,2026-12-27T19:00:00.000Z,Premier League,Crystal Palace,Arsenal,Match Winner,Away,0.684,safe,1,lost
+96a6d5b0-c4ed-5c3c-bf93-0afb50cce848,2026-12-27T04:02:36.491Z,2026-12-27T19:00:00.000Z,Premier League,Crystal Palace,Arsenal,Away Goals Over/Under,Over 1.5,0.664,safe,2,lost
